@@ -46,10 +46,8 @@ class SectionChunker:
         self.max_tokens = max_tokens
         self.source = source                       # PDF file name, saved in metadata
         self.enc = tiktoken.get_encoding(encoding)  # same tokenizer as the embedding model
-        # Used ONLY for a single paragraph that is longer than max_tokens
-        self.splitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(
-            encoding_name=encoding, chunk_size=max_tokens, chunk_overlap=overlap_tokens,
-        )
+        self.encoding = encoding
+        self.overlap_tokens = overlap_tokens
 
     def count(self, text: str) -> int:
         return len(self.enc.encode(text))
@@ -122,8 +120,20 @@ class SectionChunker:
             elif el.kind == "table":
                 pieces.extend((part, el.page) for part in self._split_table(el.text, budget))
             else:
-                pieces.extend((part, el.page) for part in self.splitter.split_text(el.text))
+                pieces.extend((part, el.page) for part in self._split_text(el.text, budget))
         return pieces
+
+    def _split_text(self, text: str, budget: int) -> list[str]:
+        """
+        Split ONE paragraph that is longer than the budget. Pieces are sized to
+        the budget (max_tokens minus the context header), not to max_tokens,
+        otherwise header + piece would overshoot the limit.
+        """
+        splitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(
+            encoding_name=self.encoding, chunk_size=budget,
+            chunk_overlap=min(self.overlap_tokens, budget // 4),
+        )
+        return splitter.split_text(text)
 
     def _split_table(self, markdown: str, budget: int) -> list[str]:
         """Split a big Markdown table by rows; each part keeps the header rows."""

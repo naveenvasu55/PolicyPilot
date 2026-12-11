@@ -1,5 +1,7 @@
 # PolicyPilot: agentic RAG assistant for company policies
 
+[![CI](https://github.com/naveenvasu55/PolicyPilot/actions/workflows/ci.yml/badge.svg)](https://github.com/naveenvasu55/PolicyPilot/actions/workflows/ci.yml)
+
 PolicyPilot answers employee questions about a 527-page corporate policy compendium
 and cites the exact policy, version, section and page. When the documents don't
 cover a question, it says so instead of guessing.
@@ -139,6 +141,8 @@ PolicyPilot/
 ├── server/            # FastAPI API + LangServe playground
 ├── ui/                # Streamlit chat app (API mode or local mode)
 ├── core/              # Settings (.env) and LangSmith tracing setup
+├── tests/             # pytest suite: fake LLM, no API calls, retrieval quality gate
+├── .github/workflows/ # CI: tests + quality gate on every push
 ├── data/              # raw PDF, processed chunks, Chroma vectors, golden Q&A
 ├── Dockerfile         # API image
 ├── Dockerfile.ui      # UI image
@@ -188,6 +192,46 @@ docker compose up --build
 
 This starts the API on port 8000 and the UI on port 8501, in API mode. The `data/`
 folder is mounted, not baked into the image, and `.env` never enters an image.
+
+---
+
+## Testing and CI
+
+```powershell
+python -m pip install -r requirements-dev.txt
+python -m pytest
+```
+
+62 tests run in about 30 seconds and **cost nothing**. The LLM is replaced by fakes, retrieval
+uses BM25, and anything touching Chroma works on a temporary copy, so tests never call
+OpenAI or LangSmith and never modify `data/`.
+
+| Area | What is tested |
+|---|---|
+| Ingestion | Context headers, tables never split (big ones split by rows with the header repeated), footnotes kept with their rule, token limit, stable content-hash IDs |
+| Indexing | Incremental sync embeds only new chunks and deletes stale ones; dry run writes nothing; the budget guard blocks expensive runs |
+| Data integrity | Chunks, Chroma vectors, manifest and golden questions agree; the planted table and footnote are intact |
+| Retrieval | Current version beats superseded; history questions can see old versions; RRF fusion |
+| LangGraph | Every path: answer, small talk, rewrite then "not found", retry then "unverified", conversation memory; made-up citation numbers dropped |
+| API | Health and readiness, validation (422), auth (401), SSE stream, LLM outage gives 503, LangServe |
+| UI | Both backends (local and API), example buttons, memory, password gate, question cap |
+| Evaluation | Abstention and citation metrics |
+
+**Quality gate:** `python -m pytest -m quality` scores BM25 retrieval on the golden questions
+and fails if hit, full or MRR drop below set thresholds, if any superseded chunk leaks, or if
+any planted trap stops being retrieved.
+
+**GitHub Actions** ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs on every push
+and pull request, with no secrets needed:
+1. compile every module
+2. run the test suite on Python 3.13
+3. run the retrieval quality gate
+4. install `ui/requirements.txt` on Python 3.14, the version Streamlit Cloud uses, so a
+   dependency break fails CI instead of the live deployment
+
+The suite has already caught one real bug. A paragraph longer than the chunk limit was split
+into pieces sized to the full limit, ignoring the context header, so those chunks overshot
+the limit. It is fixed in `ingestion/chunker.py`; the committed chunks were unaffected.
 
 ---
 
