@@ -1,0 +1,546 @@
+[
+  {
+    "qa_id": "Q001",
+    "question": "What is the minimum password length?",
+    "expected_answer": "14 characters under ITS-013 v3.0 (current, effective 2025-07-01). The 10-character rule belongs to v2.0, which is superseded.",
+    "category": "version_conflict",
+    "source_policy_ids": [
+      "ITS-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q002",
+    "question": "How often do I have to change my password?",
+    "expected_answer": "No periodic rotation is required under ITS-013 v3.0. Change it immediately if compromise is suspected. The 90-day rule in v2.0 is superseded.",
+    "category": "version_conflict",
+    "source_policy_ids": [
+      "ITS-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q003",
+    "question": "How many failed login attempts lock an account?",
+    "expected_answer": "8 consecutive failed attempts (ITS-013 v3.0). v2.0 said 5 but is superseded.",
+    "category": "version_conflict",
+    "source_policy_ids": [
+      "ITS-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q004",
+    "question": "Is multi-factor authentication mandatory?",
+    "expected_answer": "Yes, for remote access, email and all administrator accounts (ITS-013 v3.0).",
+    "category": "version_conflict",
+    "source_policy_ids": [
+      "ITS-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q005",
+    "question": "Can a G5 employee fly business class on a 12-hour flight?",
+    "expected_answer": "No. G4 to G5 employees may book Premium Economy for flights over 10 hours.",
+    "category": "table_lookup",
+    "source_policy_ids": [
+      "TRV-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q006",
+    "question": "What class can a G6 employee book for an 8-hour flight?",
+    "expected_answer": "Premium Economy (G6 to G7, flight 6 to 10 hours).",
+    "category": "table_lookup",
+    "source_policy_ids": [
+      "TRV-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q007",
+    "question": "I have two 5-hour flights with a layover, 11 hours in total. As a G7, can I fly business?",
+    "expected_answer": "No. Duration is the longest single segment (5 hours), so the class is Economy.",
+    "category": "table_lookup",
+    "source_policy_ids": [
+      "TRV-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q008",
+    "question": "Who approves a purchase of $50,000 and how many quotes are needed?",
+    "expected_answer": "The Finance Director, with 3 quotes.",
+    "category": "table_lookup",
+    "source_policy_ids": [
+      "PRC-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q009",
+    "question": "What is needed for a $300,000 purchase?",
+    "expected_answer": "Approval by the Chief Financial Officer and a formal tender.",
+    "category": "table_lookup",
+    "source_policy_ids": [
+      "PRC-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q010",
+    "question": "Can I split a $40,000 order into two $20,000 orders?",
+    "expected_answer": "No. Splitting purchases to avoid a higher approval level is prohibited and treated as a disciplinary matter.",
+    "category": "table_lookup",
+    "source_policy_ids": [
+      "PRC-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q011",
+    "question": "How many weeks of paid leave does a primary caregiver get?",
+    "expected_answer": "16 weeks at full pay (20 weeks for employees of the Netherlands entity).",
+    "category": "footnote",
+    "source_policy_ids": [
+      "HR-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q012",
+    "question": "I work for Halcyon Freight B.V. in the Netherlands. How long is my primary caregiver leave?",
+    "expected_answer": "20 weeks at full pay (footnote 1 of HR-013).",
+    "category": "footnote",
+    "source_policy_ids": [
+      "HR-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q013",
+    "question": "When do I become eligible for parental leave?",
+    "expected_answer": "After 6 months of continuous service.",
+    "category": "footnote",
+    "source_policy_ids": [
+      "HR-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q014",
+    "question": "What is the daily meal allowance for domestic business travel?",
+    "expected_answer": "USD 85 from 1 January 2026 (FIN-013). The USD 75 rate in TRV-014 is superseded.",
+    "category": "cross_document_conflict",
+    "source_policy_ids": [
+      "TRV-014",
+      "FIN-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q015",
+    "question": "What is the international daily meal allowance?",
+    "expected_answer": "USD 110 from 1 January 2026 (FIN-013), replacing USD 95 in TRV-014.",
+    "category": "cross_document_conflict",
+    "source_policy_ids": [
+      "TRV-014",
+      "FIN-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q016",
+    "question": "Do I get the meal allowance if the conference provides lunch and dinner?",
+    "expected_answer": "No. The allowance is not paid when meals are provided (TRV-014, still in force).",
+    "category": "cross_document_conflict",
+    "source_policy_ids": [
+      "TRV-014",
+      "FIN-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q017",
+    "question": "I found a personal data breach on Monday at 9am. Who do I tell, by when, and what is the regulator deadline?",
+    "expected_answer": "Report to the Data Protection Officer within 24 hours (by Tuesday 9am) via the HelixDesk privacy form. The DPO notifies the supervisory authority within 72 hours of the company becoming aware, where required.",
+    "category": "multi_hop",
+    "source_policy_ids": [
+      "DPR-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q018",
+    "question": "Does the company provide pet insurance?",
+    "expected_answer": "Not covered in the policy documents.",
+    "category": "unanswerable",
+    "source_policy_ids": [],
+    "answerable": false
+  },
+  {
+    "qa_id": "Q019",
+    "question": "Are interns eligible for stock options?",
+    "expected_answer": "Not covered in the policy documents.",
+    "category": "unanswerable",
+    "source_policy_ids": [],
+    "answerable": false
+  },
+  {
+    "qa_id": "Q020",
+    "question": "What is the office Wi-Fi password?",
+    "expected_answer": "Not covered in the policy documents.",
+    "category": "unanswerable",
+    "source_policy_ids": [],
+    "answerable": false
+  },
+  {
+    "qa_id": "Q021",
+    "question": "What is the company's revenue target for 2027?",
+    "expected_answer": "Not covered in the policy documents.",
+    "category": "unanswerable",
+    "source_policy_ids": [],
+    "answerable": false
+  },
+  {
+    "qa_id": "Q022",
+    "question": "What are the opening hours of the on-site gym?",
+    "expected_answer": "Not covered in the policy documents.",
+    "category": "unanswerable",
+    "source_policy_ids": [],
+    "answerable": false
+  },
+  {
+    "qa_id": "Q023",
+    "question": "According to FIN-007 Revenue Recognition, what is the target time for 'review asset registers', and who is it escalated to?",
+    "expected_answer": "48 hours, escalating to the Chief Financial Officer.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "FIN-007"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q024",
+    "question": "According to ITS-004 Patch Management, what is the target time for 'decommission firewall rules', and who is it escalated to?",
+    "expected_answer": "48 hours, escalating to the Change Advisory Board.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "ITS-004"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q025",
+    "question": "According to HSE-006 First Aid, what is the target time for 'review risk assessments', and who is it escalated to?",
+    "expected_answer": "48 hours, escalating to the Regional Operations Director.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "HSE-006"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q026",
+    "question": "According to HSE-007 Incident and Near-Miss Reporting, what is the target time for 'verify training certificates', and who is it escalated to?",
+    "expected_answer": "3 business days, escalating to the Head of Health, Safety and Environment.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "HSE-007"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q027",
+    "question": "According to TRV-003 Ground Transportation, what is the target time for 'reconcile mileage logs', and who is it escalated to?",
+    "expected_answer": "24 hours, escalating to the Head of Corporate Services.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "TRV-003"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q028",
+    "question": "According to ITS-013 Password and Authentication Standard, what is the target time for 'review vpn profiles', and who is it escalated to?",
+    "expected_answer": "48 hours, escalating to the Head of IT Security.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "ITS-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q029",
+    "question": "According to FIN-004 Petty Cash, what is the target time for 'document asset registers', and who is it escalated to?",
+    "expected_answer": "2 business days, escalating to the Group Financial Controller.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "FIN-004"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q030",
+    "question": "According to FIN-010 Tax Compliance, what is the target time for 'reconcile asset registers', and who is it escalated to?",
+    "expected_answer": "end of the calendar month, escalating to the Group Financial Controller.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "FIN-010"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q031",
+    "question": "According to OPS-011 Cross-Docking, what is the target time for 'review vehicle inspection logs', and who is it escalated to?",
+    "expected_answer": "5 business days, escalating to the Operations Manager.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "OPS-011"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q032",
+    "question": "According to OPS-001 Warehouse Receiving, what is the target time for 'verify inventory counts', and who is it escalated to?",
+    "expected_answer": "48 hours, escalating to the Chief Operating Officer.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "OPS-001"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q033",
+    "question": "According to FIN-006 Budget Planning, what is the target time for 'review bank reconciliations', and who is it escalated to?",
+    "expected_answer": "end of the calendar month, escalating to the Group Financial Controller.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "FIN-006"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q034",
+    "question": "According to OPS-002 Inventory Cycle Counting, what is the target time for 'inspect customs declarations', and who is it escalated to?",
+    "expected_answer": "end of the calendar month, escalating to the Operations Manager.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "OPS-002"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q035",
+    "question": "According to CSV-012 Vulnerable Customer Support, what is the target time for 'document call recordings', and who is it escalated to?",
+    "expected_answer": "end of the calendar month, escalating to the Commercial Director.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "CSV-012"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q036",
+    "question": "According to PRC-012 Supplier Payment Terms, what is the target time for 'document bid evaluations', and who is it escalated to?",
+    "expected_answer": "1 business day, escalating to the Head of Procurement.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "PRC-012"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q037",
+    "question": "According to DPR-007 Cookies and Tracking, what is the target time for 'update data sharing agreements', and who is it escalated to?",
+    "expected_answer": "1 business day, escalating to the Data Protection Officer.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "DPR-007"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q038",
+    "question": "According to ITS-003 Network Access Control, what is the target time for 'decommission security patches', and who is it escalated to?",
+    "expected_answer": "2 business days, escalating to the Chief Information Security Officer.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "ITS-003"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q039",
+    "question": "According to HSE-008 Personal Protective Equipment, what is the target time for 'document incident reports', and who is it escalated to?",
+    "expected_answer": "1 business day, escalating to the Regional Operations Director.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "HSE-008"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q040",
+    "question": "According to OPS-012 Customs Documentation, what is the target time for 'verify delivery manifests', and who is it escalated to?",
+    "expected_answer": "5 business days, escalating to the Chief Operating Officer.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "OPS-012"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q041",
+    "question": "According to PRC-013 Purchase Approval Authority Matrix, what is the target time for 'review purchase orders', and who is it escalated to?",
+    "expected_answer": "24 hours, escalating to the Chief Procurement Officer.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "PRC-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q042",
+    "question": "According to ITS-006 Security Incident Response, what is the target time for 'decommission servers', and who is it escalated to?",
+    "expected_answer": "3 business days, escalating to the Head of IT Security.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "ITS-006"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q043",
+    "question": "According to DPR-009 Vendor Data Processing Agreements, what is the target time for 'dispose of retention schedules', and who is it escalated to?",
+    "expected_answer": "10 business days, escalating to the Data Protection Officer.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "DPR-009"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q044",
+    "question": "According to FIN-010 Tax Compliance, what is the target time for 'review budget forecasts', and who is it escalated to?",
+    "expected_answer": "2 business days, escalating to the Group Financial Controller.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "FIN-010"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q045",
+    "question": "According to LEG-008 Intellectual Property, what is the target time for 'document gift registers', and who is it escalated to?",
+    "expected_answer": "2 business days, escalating to the General Counsel.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "LEG-008"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q046",
+    "question": "According to OPS-009 Dangerous Goods Shipping, what is the target time for 'inspect inventory counts', and who is it escalated to?",
+    "expected_answer": "2 business days, escalating to the Operations Manager.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "OPS-009"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q047",
+    "question": "According to TRV-014 Meals and Daily Allowances, what is the target time for 'cancel mileage logs', and who is it escalated to?",
+    "expected_answer": "3 business days, escalating to the Department Head.",
+    "category": "simple_fact",
+    "source_policy_ids": [
+      "TRV-014"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q048",
+    "question": "My baby is due in spring. How much paid time off can I take as the main carer?",
+    "expected_answer": "16 weeks at full pay as primary caregiver (20 weeks for the Netherlands entity).",
+    "category": "paraphrase",
+    "source_policy_ids": [
+      "HR-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q049",
+    "question": "How long does my login secret have to be these days?",
+    "expected_answer": "At least 14 characters (ITS-013 v3.0).",
+    "category": "paraphrase",
+    "source_policy_ids": [
+      "ITS-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q050",
+    "question": "Am I allowed to sit up front in the expensive seats on a long-haul trip if I'm grade 5?",
+    "expected_answer": "No. G4 to G5 get Premium Economy on flights over 10 hours.",
+    "category": "paraphrase",
+    "source_policy_ids": [
+      "TRV-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q051",
+    "question": "How much can I claim for food per day when I travel within the country?",
+    "expected_answer": "USD 85 per day from 1 January 2026 (FIN-013 replaced the USD 75 in TRV-014).",
+    "category": "paraphrase",
+    "source_policy_ids": [
+      "TRV-014",
+      "FIN-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q052",
+    "question": "Whose sign-off do I need to buy equipment worth fifty thousand dollars?",
+    "expected_answer": "The Finance Director, with 3 quotes.",
+    "category": "paraphrase",
+    "source_policy_ids": [
+      "PRC-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q053",
+    "question": "I accidentally emailed a customer list to the wrong person. What do I do?",
+    "expected_answer": "Report it to the Data Protection Officer within 24 hours via the HelixDesk privacy form.",
+    "category": "paraphrase",
+    "source_policy_ids": [
+      "DPR-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q054",
+    "question": "I typed my password wrong a few times and now I can't get in. How many tries do I get?",
+    "expected_answer": "8 failed attempts before lockout (ITS-013 v3.0); unlock via HelixDesk self-service.",
+    "category": "paraphrase",
+    "source_policy_ids": [
+      "ITS-013"
+    ],
+    "answerable": true
+  },
+  {
+    "qa_id": "Q055",
+    "question": "Is it OK to break a big order into a few smaller ones so my manager can approve it?",
+    "expected_answer": "No. Splitting purchases to avoid a higher approval level is prohibited.",
+    "category": "paraphrase",
+    "source_policy_ids": [
+      "PRC-013"
+    ],
+    "answerable": true
+  }
+]

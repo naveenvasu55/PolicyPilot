@@ -1,0 +1,28 @@
+services:
+  api:
+    build: .
+    image: policypilot-api:latest
+    # Secrets (OPENAI_API_KEY, LANGSMITH_API_KEY, API_KEY) come from .env,
+    # which is never copied into the image (see .dockerignore)
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      # chunks.jsonl + Chroma vectors made by `python -m ingestion.run` on your PC
+      - ./data:/app/data
+    restart: unless-stopped
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    image: policypilot-ui:latest
+    env_file: .env
+    environment:
+      UI_BACKEND: api
+      API_URL: http://api:8000      # the API container's name on the compose network
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    restart: unless-stopped

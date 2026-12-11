@@ -1,0 +1,1160 @@
+{
+  "company": "Halcyon Freight & Logistics Ltd.",
+  "document": "halcyon_policy_compendium.pdf",
+  "seed": 42,
+  "pages": 527,
+  "policies": [
+    {
+      "policy_id": "HR-001",
+      "title": "Recruitment and Selection",
+      "domain": "HR",
+      "version": "1.0",
+      "status": "Current",
+      "effective_date": "2026-02-27",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-002",
+      "title": "Employee Onboarding",
+      "domain": "HR",
+      "version": "1.1",
+      "status": "Current",
+      "effective_date": "2023-09-30",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-003",
+      "title": "Probation Period",
+      "domain": "HR",
+      "version": "2.3",
+      "status": "Current",
+      "effective_date": "2024-07-13",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-004",
+      "title": "Performance Management",
+      "domain": "HR",
+      "version": "3.0",
+      "status": "Current",
+      "effective_date": "2023-10-16",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-005",
+      "title": "Learning and Development",
+      "domain": "HR",
+      "version": "1.1",
+      "status": "Current",
+      "effective_date": "2023-03-09",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-006",
+      "title": "Flexible and Remote Work",
+      "domain": "HR",
+      "version": "1.2",
+      "status": "Current",
+      "effective_date": "2022-01-03",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-013",
+      "title": "Parental Leave",
+      "domain": "HR",
+      "version": "3.1",
+      "status": "Current",
+      "effective_date": "2025-01-01",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-007",
+      "title": "Code of Conduct",
+      "domain": "HR",
+      "version": "3.2",
+      "status": "Current",
+      "effective_date": "2024-05-07",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-008",
+      "title": "Grievance Handling",
+      "domain": "HR",
+      "version": "4.1",
+      "status": "Current",
+      "effective_date": "2024-12-28",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-009",
+      "title": "Disciplinary Procedure",
+      "domain": "HR",
+      "version": "2.0",
+      "status": "Current",
+      "effective_date": "2022-03-13",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-010",
+      "title": "Annual Leave",
+      "domain": "HR",
+      "version": "2.3",
+      "status": "Current",
+      "effective_date": "2025-12-29",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-011",
+      "title": "Employee Referral Programme",
+      "domain": "HR",
+      "version": "2.3",
+      "status": "Current",
+      "effective_date": "2025-10-31",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "HR-012",
+      "title": "Offboarding and Exit",
+      "domain": "HR",
+      "version": "1.2",
+      "status": "Current",
+      "effective_date": "2025-04-05",
+      "owner": "Chief People Officer"
+    },
+    {
+      "policy_id": "ITS-001",
+      "title": "Acceptable Use of IT Assets",
+      "domain": "ITS",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2022-01-22",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-013",
+      "title": "Password and Authentication Standard",
+      "domain": "ITS",
+      "version": "2.0",
+      "status": "Superseded",
+      "effective_date": "2023-01-01",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-002",
+      "title": "Endpoint Protection",
+      "domain": "ITS",
+      "version": "1.2",
+      "status": "Current",
+      "effective_date": "2024-04-02",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-003",
+      "title": "Network Access Control",
+      "domain": "ITS",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2023-01-18",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-004",
+      "title": "Patch Management",
+      "domain": "ITS",
+      "version": "4.3",
+      "status": "Current",
+      "effective_date": "2022-05-28",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-005",
+      "title": "Vulnerability Management",
+      "domain": "ITS",
+      "version": "1.0",
+      "status": "Current",
+      "effective_date": "2026-04-13",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-006",
+      "title": "Security Incident Response",
+      "domain": "ITS",
+      "version": "2.3",
+      "status": "Current",
+      "effective_date": "2022-03-17",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-007",
+      "title": "Backup and Recovery",
+      "domain": "ITS",
+      "version": "1.1",
+      "status": "Current",
+      "effective_date": "2024-04-25",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-008",
+      "title": "Encryption Standard",
+      "domain": "ITS",
+      "version": "4.1",
+      "status": "Current",
+      "effective_date": "2026-08-30",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-009",
+      "title": "Privileged Access Management",
+      "domain": "ITS",
+      "version": "4.1",
+      "status": "Current",
+      "effective_date": "2024-08-04",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-013",
+      "title": "Password and Authentication Standard",
+      "domain": "ITS",
+      "version": "3.0",
+      "status": "Current",
+      "effective_date": "2025-07-01",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-010",
+      "title": "Secure Software Development",
+      "domain": "ITS",
+      "version": "2.1",
+      "status": "Current",
+      "effective_date": "2025-09-12",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-011",
+      "title": "Cloud Security",
+      "domain": "ITS",
+      "version": "4.2",
+      "status": "Current",
+      "effective_date": "2025-01-03",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "ITS-012",
+      "title": "Removable Media",
+      "domain": "ITS",
+      "version": "1.1",
+      "status": "Current",
+      "effective_date": "2024-07-07",
+      "owner": "Chief Information Security Officer"
+    },
+    {
+      "policy_id": "TRV-013",
+      "title": "Air Travel and Class of Service",
+      "domain": "TRV",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2025-04-01",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-001",
+      "title": "Business Travel Booking",
+      "domain": "TRV",
+      "version": "3.1",
+      "status": "Current",
+      "effective_date": "2023-06-06",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-002",
+      "title": "Hotel Accommodation",
+      "domain": "TRV",
+      "version": "3.0",
+      "status": "Current",
+      "effective_date": "2026-10-18",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-003",
+      "title": "Ground Transportation",
+      "domain": "TRV",
+      "version": "1.0",
+      "status": "Current",
+      "effective_date": "2025-11-09",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-004",
+      "title": "Corporate Card Usage",
+      "domain": "TRV",
+      "version": "3.3",
+      "status": "Current",
+      "effective_date": "2022-08-11",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-005",
+      "title": "Travel Insurance",
+      "domain": "TRV",
+      "version": "2.1",
+      "status": "Current",
+      "effective_date": "2022-08-25",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-006",
+      "title": "Visa and Immigration Support",
+      "domain": "TRV",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2024-08-20",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-014",
+      "title": "Meals and Daily Allowances",
+      "domain": "TRV",
+      "version": "1.3",
+      "status": "Current",
+      "effective_date": "2024-03-01",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-007",
+      "title": "Client Entertainment",
+      "domain": "TRV",
+      "version": "1.3",
+      "status": "Current",
+      "effective_date": "2023-03-26",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-008",
+      "title": "Mileage Reimbursement",
+      "domain": "TRV",
+      "version": "4.2",
+      "status": "Current",
+      "effective_date": "2024-01-11",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-009",
+      "title": "Travel Safety and Security",
+      "domain": "TRV",
+      "version": "1.3",
+      "status": "Current",
+      "effective_date": "2023-11-01",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-010",
+      "title": "Conference Attendance",
+      "domain": "TRV",
+      "version": "2.3",
+      "status": "Current",
+      "effective_date": "2024-05-16",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-011",
+      "title": "Expense Report Submission",
+      "domain": "TRV",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2023-01-17",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "TRV-012",
+      "title": "Travel Advances",
+      "domain": "TRV",
+      "version": "1.3",
+      "status": "Current",
+      "effective_date": "2022-11-15",
+      "owner": "Head of Corporate Services"
+    },
+    {
+      "policy_id": "PRC-001",
+      "title": "Vendor Onboarding",
+      "domain": "PRC",
+      "version": "1.2",
+      "status": "Current",
+      "effective_date": "2023-05-02",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-002",
+      "title": "Competitive Bidding",
+      "domain": "PRC",
+      "version": "2.1",
+      "status": "Current",
+      "effective_date": "2023-12-08",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-003",
+      "title": "Contract Management",
+      "domain": "PRC",
+      "version": "4.1",
+      "status": "Current",
+      "effective_date": "2026-05-30",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-013",
+      "title": "Purchase Approval Authority Matrix",
+      "domain": "PRC",
+      "version": "2.2",
+      "status": "Current",
+      "effective_date": "2024-09-01",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-004",
+      "title": "Purchase Requisitions",
+      "domain": "PRC",
+      "version": "3.2",
+      "status": "Current",
+      "effective_date": "2023-06-24",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-005",
+      "title": "Supplier Performance Review",
+      "domain": "PRC",
+      "version": "2.2",
+      "status": "Current",
+      "effective_date": "2026-02-06",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-006",
+      "title": "Sole Source Justification",
+      "domain": "PRC",
+      "version": "4.1",
+      "status": "Current",
+      "effective_date": "2026-06-30",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-007",
+      "title": "Conflict of Interest in Purchasing",
+      "domain": "PRC",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2024-03-20",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-008",
+      "title": "Sustainable Sourcing",
+      "domain": "PRC",
+      "version": "2.3",
+      "status": "Current",
+      "effective_date": "2022-01-14",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-009",
+      "title": "Inventory Purchasing",
+      "domain": "PRC",
+      "version": "1.3",
+      "status": "Current",
+      "effective_date": "2026-08-30",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-010",
+      "title": "IT Procurement",
+      "domain": "PRC",
+      "version": "3.2",
+      "status": "Current",
+      "effective_date": "2026-02-03",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-011",
+      "title": "Purchase Order Changes",
+      "domain": "PRC",
+      "version": "2.0",
+      "status": "Current",
+      "effective_date": "2024-11-06",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "PRC-012",
+      "title": "Supplier Payment Terms",
+      "domain": "PRC",
+      "version": "2.2",
+      "status": "Current",
+      "effective_date": "2025-02-23",
+      "owner": "Chief Procurement Officer"
+    },
+    {
+      "policy_id": "FIN-001",
+      "title": "Accounts Payable",
+      "domain": "FIN",
+      "version": "2.2",
+      "status": "Current",
+      "effective_date": "2026-01-27",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-002",
+      "title": "Accounts Receivable",
+      "domain": "FIN",
+      "version": "2.0",
+      "status": "Current",
+      "effective_date": "2023-10-27",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-003",
+      "title": "Month-End Close",
+      "domain": "FIN",
+      "version": "4.2",
+      "status": "Current",
+      "effective_date": "2025-08-20",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-004",
+      "title": "Petty Cash",
+      "domain": "FIN",
+      "version": "2.1",
+      "status": "Current",
+      "effective_date": "2022-11-12",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-013",
+      "title": "Finance Circular FC-2025-07: Revised Daily Allowance Rates",
+      "domain": "FIN",
+      "version": "1.0",
+      "status": "Current",
+      "effective_date": "2026-01-01",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-005",
+      "title": "Fixed Asset Management",
+      "domain": "FIN",
+      "version": "3.2",
+      "status": "Current",
+      "effective_date": "2024-03-19",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-006",
+      "title": "Budget Planning",
+      "domain": "FIN",
+      "version": "1.3",
+      "status": "Current",
+      "effective_date": "2026-10-28",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-007",
+      "title": "Revenue Recognition",
+      "domain": "FIN",
+      "version": "3.3",
+      "status": "Current",
+      "effective_date": "2022-08-01",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-008",
+      "title": "Intercompany Transactions",
+      "domain": "FIN",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2024-12-08",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-009",
+      "title": "Bank Account Management",
+      "domain": "FIN",
+      "version": "1.0",
+      "status": "Current",
+      "effective_date": "2023-01-17",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-010",
+      "title": "Tax Compliance",
+      "domain": "FIN",
+      "version": "2.0",
+      "status": "Current",
+      "effective_date": "2024-12-27",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-011",
+      "title": "Payroll Processing",
+      "domain": "FIN",
+      "version": "3.2",
+      "status": "Current",
+      "effective_date": "2022-01-11",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "FIN-012",
+      "title": "Audit Preparation",
+      "domain": "FIN",
+      "version": "2.0",
+      "status": "Current",
+      "effective_date": "2022-01-30",
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "policy_id": "LEG-001",
+      "title": "Anti-Bribery and Corruption",
+      "domain": "LEG",
+      "version": "3.1",
+      "status": "Current",
+      "effective_date": "2025-10-19",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "LEG-002",
+      "title": "Gifts and Hospitality",
+      "domain": "LEG",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2023-12-13",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "LEG-003",
+      "title": "Whistleblowing",
+      "domain": "LEG",
+      "version": "2.1",
+      "status": "Current",
+      "effective_date": "2025-10-23",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "LEG-004",
+      "title": "Sanctions and Export Control",
+      "domain": "LEG",
+      "version": "3.3",
+      "status": "Current",
+      "effective_date": "2025-07-03",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "LEG-005",
+      "title": "Records Retention",
+      "domain": "LEG",
+      "version": "3.2",
+      "status": "Current",
+      "effective_date": "2022-02-06",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "LEG-006",
+      "title": "Contract Review",
+      "domain": "LEG",
+      "version": "4.2",
+      "status": "Current",
+      "effective_date": "2024-12-09",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "LEG-007",
+      "title": "Competition Law",
+      "domain": "LEG",
+      "version": "4.2",
+      "status": "Current",
+      "effective_date": "2025-04-10",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "LEG-008",
+      "title": "Intellectual Property",
+      "domain": "LEG",
+      "version": "3.0",
+      "status": "Current",
+      "effective_date": "2026-07-22",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "LEG-009",
+      "title": "Litigation Hold",
+      "domain": "LEG",
+      "version": "1.3",
+      "status": "Current",
+      "effective_date": "2023-08-13",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "LEG-010",
+      "title": "Regulatory Inspections",
+      "domain": "LEG",
+      "version": "2.3",
+      "status": "Current",
+      "effective_date": "2024-05-21",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "LEG-011",
+      "title": "Third-Party Due Diligence",
+      "domain": "LEG",
+      "version": "2.3",
+      "status": "Current",
+      "effective_date": "2024-07-26",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "LEG-012",
+      "title": "Social Media and Public Statements",
+      "domain": "LEG",
+      "version": "4.3",
+      "status": "Current",
+      "effective_date": "2023-10-30",
+      "owner": "General Counsel"
+    },
+    {
+      "policy_id": "HSE-001",
+      "title": "Workplace Safety",
+      "domain": "HSE",
+      "version": "1.1",
+      "status": "Current",
+      "effective_date": "2024-12-02",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "HSE-002",
+      "title": "Forklift Operation",
+      "domain": "HSE",
+      "version": "3.1",
+      "status": "Current",
+      "effective_date": "2022-06-12",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "HSE-003",
+      "title": "Manual Handling",
+      "domain": "HSE",
+      "version": "4.1",
+      "status": "Current",
+      "effective_date": "2026-07-10",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "HSE-004",
+      "title": "Hazardous Materials",
+      "domain": "HSE",
+      "version": "4.2",
+      "status": "Current",
+      "effective_date": "2025-04-16",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "HSE-005",
+      "title": "Fire Safety and Evacuation",
+      "domain": "HSE",
+      "version": "1.1",
+      "status": "Current",
+      "effective_date": "2024-10-21",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "HSE-006",
+      "title": "First Aid",
+      "domain": "HSE",
+      "version": "1.1",
+      "status": "Current",
+      "effective_date": "2026-10-01",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "HSE-007",
+      "title": "Incident and Near-Miss Reporting",
+      "domain": "HSE",
+      "version": "1.0",
+      "status": "Current",
+      "effective_date": "2025-06-11",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "HSE-008",
+      "title": "Personal Protective Equipment",
+      "domain": "HSE",
+      "version": "4.2",
+      "status": "Current",
+      "effective_date": "2022-09-24",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "HSE-009",
+      "title": "Driver Fatigue Management",
+      "domain": "HSE",
+      "version": "1.1",
+      "status": "Current",
+      "effective_date": "2022-10-10",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "HSE-010",
+      "title": "Environmental Waste",
+      "domain": "HSE",
+      "version": "1.0",
+      "status": "Current",
+      "effective_date": "2024-10-08",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "HSE-011",
+      "title": "Contractor Safety",
+      "domain": "HSE",
+      "version": "2.1",
+      "status": "Current",
+      "effective_date": "2025-09-09",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "HSE-012",
+      "title": "Ergonomics",
+      "domain": "HSE",
+      "version": "4.2",
+      "status": "Current",
+      "effective_date": "2026-04-27",
+      "owner": "Head of Health, Safety and Environment"
+    },
+    {
+      "policy_id": "DPR-001",
+      "title": "Data Classification",
+      "domain": "DPR",
+      "version": "1.2",
+      "status": "Current",
+      "effective_date": "2022-05-16",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-002",
+      "title": "Personal Data Processing",
+      "domain": "DPR",
+      "version": "1.2",
+      "status": "Current",
+      "effective_date": "2024-01-20",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-013",
+      "title": "Personal Data Breach Response",
+      "domain": "DPR",
+      "version": "2.0",
+      "status": "Current",
+      "effective_date": "2025-05-15",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-003",
+      "title": "Data Subject Requests",
+      "domain": "DPR",
+      "version": "4.2",
+      "status": "Current",
+      "effective_date": "2022-10-25",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-004",
+      "title": "Data Retention and Disposal",
+      "domain": "DPR",
+      "version": "2.0",
+      "status": "Current",
+      "effective_date": "2026-08-27",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-005",
+      "title": "Privacy by Design",
+      "domain": "DPR",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2025-10-07",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-006",
+      "title": "Cross-Border Data Transfers",
+      "domain": "DPR",
+      "version": "2.2",
+      "status": "Current",
+      "effective_date": "2023-06-04",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-007",
+      "title": "Cookies and Tracking",
+      "domain": "DPR",
+      "version": "1.3",
+      "status": "Current",
+      "effective_date": "2022-09-18",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-008",
+      "title": "Employee Monitoring",
+      "domain": "DPR",
+      "version": "3.0",
+      "status": "Current",
+      "effective_date": "2023-11-25",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-009",
+      "title": "Vendor Data Processing Agreements",
+      "domain": "DPR",
+      "version": "1.0",
+      "status": "Current",
+      "effective_date": "2026-04-08",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-010",
+      "title": "Privacy Impact Assessments",
+      "domain": "DPR",
+      "version": "4.1",
+      "status": "Current",
+      "effective_date": "2022-10-28",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-011",
+      "title": "Data Minimisation",
+      "domain": "DPR",
+      "version": "3.3",
+      "status": "Current",
+      "effective_date": "2025-10-29",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "DPR-012",
+      "title": "CCTV Usage",
+      "domain": "DPR",
+      "version": "1.3",
+      "status": "Current",
+      "effective_date": "2026-06-17",
+      "owner": "Data Protection Officer"
+    },
+    {
+      "policy_id": "OPS-001",
+      "title": "Warehouse Receiving",
+      "domain": "OPS",
+      "version": "4.2",
+      "status": "Current",
+      "effective_date": "2023-09-12",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "OPS-002",
+      "title": "Inventory Cycle Counting",
+      "domain": "OPS",
+      "version": "4.3",
+      "status": "Current",
+      "effective_date": "2023-03-16",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "OPS-003",
+      "title": "Order Picking and Packing",
+      "domain": "OPS",
+      "version": "1.3",
+      "status": "Current",
+      "effective_date": "2023-01-24",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "OPS-004",
+      "title": "Cold Chain Handling",
+      "domain": "OPS",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2022-12-12",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "OPS-005",
+      "title": "Fleet Maintenance",
+      "domain": "OPS",
+      "version": "4.3",
+      "status": "Current",
+      "effective_date": "2024-10-29",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "OPS-006",
+      "title": "Route Planning",
+      "domain": "OPS",
+      "version": "1.2",
+      "status": "Current",
+      "effective_date": "2024-03-07",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "OPS-007",
+      "title": "Proof of Delivery",
+      "domain": "OPS",
+      "version": "3.2",
+      "status": "Current",
+      "effective_date": "2023-02-20",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "OPS-008",
+      "title": "Returns Processing",
+      "domain": "OPS",
+      "version": "3.3",
+      "status": "Current",
+      "effective_date": "2026-06-17",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "OPS-009",
+      "title": "Dangerous Goods Shipping",
+      "domain": "OPS",
+      "version": "4.3",
+      "status": "Current",
+      "effective_date": "2023-09-04",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "OPS-010",
+      "title": "Yard Management",
+      "domain": "OPS",
+      "version": "2.3",
+      "status": "Current",
+      "effective_date": "2022-12-04",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "OPS-011",
+      "title": "Cross-Docking",
+      "domain": "OPS",
+      "version": "2.3",
+      "status": "Current",
+      "effective_date": "2023-04-01",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "OPS-012",
+      "title": "Customs Documentation",
+      "domain": "OPS",
+      "version": "4.3",
+      "status": "Current",
+      "effective_date": "2023-11-22",
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "policy_id": "CSV-001",
+      "title": "Customer Complaint Handling",
+      "domain": "CSV",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2022-03-25",
+      "owner": "Head of Customer Experience"
+    },
+    {
+      "policy_id": "CSV-002",
+      "title": "Service Level Agreements",
+      "domain": "CSV",
+      "version": "4.0",
+      "status": "Current",
+      "effective_date": "2026-04-27",
+      "owner": "Head of Customer Experience"
+    },
+    {
+      "policy_id": "CSV-003",
+      "title": "Refunds and Credit Notes",
+      "domain": "CSV",
+      "version": "2.1",
+      "status": "Current",
+      "effective_date": "2025-10-09",
+      "owner": "Head of Customer Experience"
+    },
+    {
+      "policy_id": "CSV-004",
+      "title": "Call Quality Monitoring",
+      "domain": "CSV",
+      "version": "4.3",
+      "status": "Current",
+      "effective_date": "2026-05-09",
+      "owner": "Head of Customer Experience"
+    },
+    {
+      "policy_id": "CSV-005",
+      "title": "Escalation Management",
+      "domain": "CSV",
+      "version": "4.2",
+      "status": "Current",
+      "effective_date": "2022-12-07",
+      "owner": "Head of Customer Experience"
+    },
+    {
+      "policy_id": "CSV-006",
+      "title": "Customer Communication Standards",
+      "domain": "CSV",
+      "version": "2.1",
+      "status": "Current",
+      "effective_date": "2022-07-12",
+      "owner": "Head of Customer Experience"
+    },
+    {
+      "policy_id": "CSV-007",
+      "title": "Key Account Management",
+      "domain": "CSV",
+      "version": "3.3",
+      "status": "Current",
+      "effective_date": "2025-06-21",
+      "owner": "Head of Customer Experience"
+    },
+    {
+      "policy_id": "CSV-008",
+      "title": "Claims for Damaged Goods",
+      "domain": "CSV",
+      "version": "3.1",
+      "status": "Current",
+      "effective_date": "2026-08-12",
+      "owner": "Head of Customer Experience"
+    },
+    {
+      "policy_id": "CSV-009",
+      "title": "Customer Feedback Surveys",
+      "domain": "CSV",
+      "version": "2.0",
+      "status": "Current",
+      "effective_date": "2024-01-19",
+      "owner": "Head of Customer Experience"
+    },
+    {
+      "policy_id": "CSV-010",
+      "title": "Social Media Support",
+      "domain": "CSV",
+      "version": "2.1",
+      "status": "Current",
+      "effective_date": "2023-09-27",
+      "owner": "Head of Customer Experience"
+    },
+    {
+      "policy_id": "CSV-011",
+      "title": "Knowledge Base Maintenance",
+      "domain": "CSV",
+      "version": "3.0",
+      "status": "Current",
+      "effective_date": "2024-11-28",
+      "owner": "Head of Customer Experience"
+    },
+    {
+      "policy_id": "CSV-012",
+      "title": "Vulnerable Customer Support",
+      "domain": "CSV",
+      "version": "3.0",
+      "status": "Current",
+      "effective_date": "2026-01-27",
+      "owner": "Head of Customer Experience"
+    }
+  ]
+}

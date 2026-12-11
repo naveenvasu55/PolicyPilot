@@ -1,0 +1,39 @@
+# --- data_gen (step 1: synthetic document) ---
+reportlab>=4.2
+faker>=30.0
+pypdf>=5.0        # used only to check the generated PDF
+
+# --- core settings ---
+pydantic-settings>=2.4
+
+# --- ingestion (step 2: load, chunk, embed, store) ---
+pymupdf>=1.24                  # PDF text + table extraction
+tiktoken>=0.7                  # token counting (same tokenizer as the embedding model)
+langchain-core>=1.0
+langchain-text-splitters>=1.0
+langchain-openai>=1.0          # OpenAIEmbeddings (text-embedding-3-small)
+langchain-chroma>=1.0          # Chroma vector store integration
+
+# --- retrieval (step 3: hybrid search) ---
+rank-bm25>=0.2.2               # BM25 keyword scoring
+
+# --- graph (step 4: LangGraph workflow) ---
+# Pinned because Windows Smart App Control blocks the native file inside
+# ormsgpack 1.11+ ("An Application Control policy has blocked this file").
+# langgraph-checkpoint 3.0.0 is the newest that accepts ormsgpack 1.10.
+# If your PC doesn't block it, you can relax these to: langgraph>=1.0
+langgraph>=1.0,<1.1
+langgraph-checkpoint==3.0.0
+ormsgpack==1.10.0
+
+# --- LangSmith (step 5: tracing + evaluation) ---
+langsmith>=0.16                # evaluate(..., upload_runs=...) needs a recent SDK
+
+# --- API server (step 6: FastAPI + LangServe playground) ---
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+langserve[server]>=0.3,<0.4
+
+# --- Streamlit UI (step 7) ---
+streamlit>=1.40
+httpx>=0.27

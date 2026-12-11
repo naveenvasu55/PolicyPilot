@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#1F3A5F"
+
+[server]
+# Max upload size isn't used (no uploads); keep the default security settings
+headless = true
+
+[browser]
+gatherUsageStats = false

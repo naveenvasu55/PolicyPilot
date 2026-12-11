@@ -1,0 +1,17 @@
+# --- secrets: never commit ---
+.env
+.streamlit/secrets.toml
+
+# --- Python ---
+.venv/
+rag-project/
+__pycache__/
+*.pyc
+
+# --- generated data ---
+# data/raw, data/processed and data/chroma ARE committed on purpose: the
+# documents are synthetic (fictional company), and Streamlit Community Cloud
+# needs the chunks + vectors because it can't run ingestion itself.
+# Timestamped evaluation reports are kept local; copy the ones you want to
+# show into docs/ instead.
+data/eval/e2e_report_*.json

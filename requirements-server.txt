@@ -1,0 +1,18 @@
+# Only what the API server needs at runtime (used by the Dockerfile).
+# No PDF / data-generation libraries -> much smaller image.
+# For development on your PC keep using requirements.txt (everything).
+
+pydantic-settings>=2.4
+langchain-core>=1.0
+langchain-openai>=1.0
+langchain-chroma>=1.0
+rank-bm25>=0.2.2
+langgraph>=1.0,<1.1
+langgraph-checkpoint==3.0.0
+ormsgpack==1.10.0
+langsmith>=0.16
+
+# API layer
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+langserve[server]>=0.3,<0.4    # playground UI (maintenance mode, see server/app.py)
